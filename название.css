@@ -1,0 +1,57 @@
+body {
+  background-image: url("https://avatars.mds.yandex.net/i?id=ba55b7acc78c752631ca8596f1f081413b8411af-5151195-images-thumbs&n=13");
+background-size: cover;
+}
+
+    a {
+        text-shadow: 2px 2px 4px rgba(0, 0, 0.5 , 3);
+         color: rgb(255, 255, 255);
+         font-size: 40px;
+         text-decoration: none;
+        
+    }
+a:hover {
+    color:rgb(0, 255, 64);
+    font-size: 40px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0.5 , 3);
+    text-decoration: none;
+}
+    h1 { font-size: 80px;
+        text-align: center;
+        color:rgb(251, 255, 0);
+
+    }
+    p {
+        font-size: 40px;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0.5 , 3);
+        color: rgb(251, 255, 0);
+    }
+
+    input {
+       font-size: 20px;  
+        background-color: rgb(#ffff);
+  color: rgb(0, 0, 0 );
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+    }
+    button {
+       font-size: 20px; 
+       color: rgb(0, 0, 0 );
+    }
+  button:hover {
+    color:rgb(0, 255, 64);
+     font-size: 20px;
+  }
+  button {
+       font-size: 50px; 
+       color: rgb(0, 0, 0 );
+       background-color: #FFFF;
+         text-align: center;
+    }
+  button:hover {
+    color:rgb(0, 255, 64);
+     font-size: 50px;
+     background-color:rgb(176, 1, 182);
+     text-align: center;
+  }

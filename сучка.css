@@ -1,0 +1,58 @@
+body {
+  background-image: url("https://avatars.mds.yandex.net/i?id=19496254b20da0a315d3a677d6ca2605_l-5232270-images-thumbs&n=13");
+background-size: cover;
+}
+
+h1 { font-size: 100px;
+        text-align: center;
+        color:rgb(251, 255, 0);}
+
+
+        form {
+  padding: 20px;
+  background: rgba(255, 255, 255, 20%);
+  border-radius: 12px;
+  font-family: 'Arial', sans-serif;
+  color: rgb(44, 156, 34);
+}
+
+
+select {
+  width: 100%;
+  padding: 10px 15px;
+  font-size: 16px;
+  color: #fff;
+  background-color: rgba(115, 114, 114, 20%);
+  border: 2px solid #555;
+  border-radius: 8px;
+  outline: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+
+select:hover {
+  border-color: #ff4500; 
+}
+
+
+label {
+  display: 1 ;
+  margin-bottom: 10px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+button {
+       font-size: 50px; 
+       color: rgb(0, 0, 0 );
+       background-color: #FFFF;
+         text-align: center;
+    }
+  button:hover {
+    color:rgb(0, 255, 64);
+     font-size: 50px;
+     background-color:rgb(176, 1, 182);
+     text-align: center;
+  }
